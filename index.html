@@ -1,0 +1,88 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd"> 
+<!-- Site design by Aaron Drake. Visit aarondrake.org
+-->
+<html> 
+<head> 
+<script type="text/javascript" src="jquery-1.7.2.js"></script> 
+ 
+<script type="text/javascript" src="fadeslideshow.js"> 
+</script> 
+ 
+<script type="text/javascript"> 
+ 
+var mygallery=new fadeSlideShow({//first "" is for links, second "" is _new for new win, and third "" is for caption
+	wrapperid: "fadeshow1", //ID of blank DIV on page to house Slideshow
+	dimensions: [470, 625], //width/height of gallery in pixels. Should reflect dimensions of largest image
+	imagearray: [
+		["images/DSC00589.JPG", "", "", ""],
+		["images/DSC00592.JPG", "", "", ""],
+		["images/DSC00596.JPG", "", "", ""],
+		["images/DSC00597.JPG", "", "", ""],
+		["images/DSC00599.JPG", "", "", ""],
+		["images/DSC00601.JPG", "", "", ""],
+		["images/DSC00605.JPG", "", "", ""],
+		["images/DSC00606.JPG", "", "", ""],
+		["images/DSC00608.JPG", "", "", ""],
+		["images/DSC00611.JPG", "", "", ""],
+		["images/DSC00612.JPG", "", "", ""],
+		["images/DSC00615.JPG", "", "", ""],
+		["images/DSC00617.JPG", "", "", ""],
+		["images/DSC00620.JPG", "", "", ""],
+		["images/DSC00621.JPG", "", "", ""],
+		["images/DSC00622.JPG", "", "", ""],
+		["images/DSC00626.JPG", "", "", ""],
+		["images/DSC00630.JPG", "", "", ""],
+		["images/DSC00631.JPG", "", "", ""],
+		["images/DSC00632.JPG", "", "", ""]
+	],
+	displaymode: {type:'auto', pause:2000, cycles:0, wraparound:false},
+	persist: false, //remember last viewed slide and recall within same session?
+	fadeduration: 1500, //transition duration (milliseconds)
+	descreveal: "ondemand",
+	togglerid: ""
+})
+ 
+ 
+</script> 
+<title>guy forces his wife to dress in a garbage bag for the next three years</title> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"> 
+</head> 
+ 
+<body bgcolor="#000000"> 
+<table bgcolor="#000000" align="center" width="470" border="0" cellspacing="0" cellpadding="0"> 
+  <tr> 
+    <td bgcolor="#000000"><div id="fadeshow1"></div> 
+<audio id="site-audio" autoplay loop preload="auto">
+  <source src="Garbage%20Bag.mp3" type="audio/mpeg">
+</audio>
+<script>
+(function () {
+  var audio = document.getElementById("site-audio");
+  audio.volume = 0.15;
+
+  function startAudio() {
+    audio.volume = 0.15;
+    var playback = audio.play();
+    if (playback && typeof playback.catch === "function") {
+      playback.catch(function () {});
+    }
+  }
+
+  startAudio();
+  document.addEventListener("pointerdown", startAudio, { once: true });
+  document.addEventListener("keydown", startAudio, { once: true });
+})();
+</script> 
+<br /> 
+</td> 
+  </tr> 
+</table> 
+ 
+
+<div style="width:470px;margin:12px auto 18px auto;text-align:center;color:#bdbdbd;font-family:Arial,sans-serif;font-size:10px;line-height:1.5;">
+  <div>A NOTE ON PRESERVATION</div>
+  <div>This is an independent archival project preserved for historical and educational purposes. It is not affiliated with or endorsed by the original creators or rights holders. All original content and intellectual property remain the property of their respective owners.</div>
+</div>
+</body> 
+</html> 
