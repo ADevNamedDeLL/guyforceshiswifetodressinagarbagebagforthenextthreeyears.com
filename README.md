@@ -2,7 +2,7 @@
 
 A preservation-focused reconstruction of the archived website captured on **September 3, 2017 at 22:02:46 UTC**.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/guyforceshiswifetodressinagarbagebagforthenextthreeyears.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project preserves the original website as a static site. The aim is to retain its original presentation, slideshow, photographs, audio, and overall layout while making the recovered material usable in current browsers.
 
